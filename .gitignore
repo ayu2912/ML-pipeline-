@@ -1,0 +1,26 @@
+# dataset — provided by Peakflo, not redistributed
+accounts-bills.json
+
+# uv venv
+.venv/
+
+# python bytecode
+__pycache__/
+*.pyc
+
+# jupyter autosave
+.ipynb_checkpoints/
+
+# claude code (local-only settings)
+.claude/settings.local.json
+
+# regenerated artifact (not part of submission)
+artifacts/
+
+# trained model artifacts
+models/*.joblib
+models/*.pkl
+
+# data files (not redistributed)
+data/*.json
+data/*.csv
